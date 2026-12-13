@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">FM8 Rig</string>
+    <string name="app_subtitle">M-VAVE FM-1 · M8 · SMK-37</string>
+    <string name="nav_fm1">FM-1</string>
+    <string name="nav_m8">M8</string>
+    <string name="nav_smk37">SMK-37</string>
+    <string name="nav_keys">KEYS</string>
+    <string name="nav_hub">HUB</string>
+    <string name="action_play">Play</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_panic">Panic — All Notes Off</string>
+    <string name="action_import_syx">Import .syx</string>
+    <string name="action_export_syx">Export .syx</string>
+    <string name="action_send_syx">Send to FM-1</string>
+    <string name="action_save_patch">Save Patch</string>
+    <string name="action_scan_midi">Scan USB / BLE MIDI</string>
+    <string name="cd_oscilloscope">Live audio waveform oscilloscope</string>
+    <string name="cd_algorithm_graph">Six-operator FM algorithm routing diagram</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FM8 Rig Console",
+  "description": "Standalone 6-op FM synthesizer, Dirtywave M8-style hex tracker, SMK-37 CC mapper, playable 37-key deck, and live USB/BLE MIDI hub for M-VAVE FM-1, Dirtywave M8, and SMK-37.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
